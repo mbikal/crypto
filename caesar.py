@@ -8,7 +8,8 @@ def encrypt(p, k):
             c += char
     return c
 
-def decrypt(c, 
+def decrypt(c, k):
+    p= ""
     for char in c:
         code = ord(char)
         if 32<= code <=126:
